@@ -1,0 +1,19 @@
+VertexLitGeneric
+{ 
+
+	"$basetexture" "models/geralts_augmentations/mecha/t1_backpack_CA"
+     "$bumpmap" "models/geralts_augmentations/mecha/t1_backpack_CA_N3"
+	"$blendtintbybasealpha" 0
+//	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" "1"
+	"$envmaptint" "[ 0.04 0.04 0.04 ]"
+	"$ambientocclusion" "1"
+	"$phong" "1"
+               "$phongexponent" "10"
+	"$phongboost" "2.3"
+	"$phongfresnelranges" "[.7 .82 31]"
+	"$phongtint" "[1.05 .83 .83]"
+	"$model" "1"
+	"$phongalbedotint" "1"
+"$phongwarptexture" "models/geralts_augmentations/mecha/striderwarp"
+}

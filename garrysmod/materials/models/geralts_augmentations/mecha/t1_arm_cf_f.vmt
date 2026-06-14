@@ -1,0 +1,22 @@
+VertexLitGeneric
+{ 
+
+	"$basetexture"	"models\geralts_augmentations\mecha\t1_arm_cF"
+	"$bumpmap"	"models\geralts_augmentations\mecha\t1_arm_cF_n"
+	"$blendtintbybasealpha" 0
+//	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" "1"
+//	"$envmaptint" "[ 0.4 0.4 0.4 ]"
+	"$ambientocclusion" "1"
+	"$phong" "1"
+        "$phongexponent" "5"
+	"$phongboost" "2.3"
+	"$phongfresnelranges" "[1.7 1.7 1.7]"
+	"$phongtint" "[1.5 1.5 1.5]"
+	"$model" "1"
+	"$phongalbedotint" "1"
+
+	$color2 "{ 255 255 255 }"
+
+
+}
